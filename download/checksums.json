@@ -5,13 +5,13 @@
     "version": "2026.7"
   },
   "bootc": {
-    "url": "https://github.com/bootc-dev/bootc/releases/download/v1.17.5/bootc-1.17.5.tar.zstd",
-    "sha256": "6be0a34b3b9f89f5320c1862c2fcc71acea3c043793face5c4686e67e0e19297",
-    "version": "1.17.5"
+    "url": "https://github.com/bootc-dev/bootc/releases/download/v1.17.7/bootc-1.17.7.tar.zstd",
+    "sha256": "ccacd98defd93d307e7888638afa7ce7f8089bfe22899745af7ae5d9a831daf5",
+    "version": "1.17.7"
   },
   "bootc-vendor": {
-    "url": "https://github.com/bootc-dev/bootc/releases/download/v1.17.5/bootc-1.17.5-vendor.tar.zstd",
-    "sha256": "76acc8b29f33a274a868b37acca90380ed7c8fad186cbbf18a070437685b4a96",
-    "version": "1.17.5"
+    "url": "https://github.com/bootc-dev/bootc/releases/download/v1.17.7/bootc-1.17.7-vendor.tar.zstd",
+    "sha256": "38b50d758873de81aa8a695ecfa658e5e4ad44bfc043fa0c5be2083933907ad0",
+    "version": "1.17.7"
   }
 }
