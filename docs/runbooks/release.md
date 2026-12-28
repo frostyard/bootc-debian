@@ -42,8 +42,6 @@ Debian 14 (forky) packages, attests them, creates the GitHub release with all
    packages to `forky`, component `image`, then dispatches a frostyard/snosi
    image build
    ([core ADR-0056](https://github.com/frostyard/core/blob/main/docs/adr/0056-rebuild-images-after-apt-publication.md)).
-   It refuses the request until it registers this repository for `forky`
-   (frostyard/apt-publisher#50).
 
 Never run this manually from an agent: the run on `main` creates a release and
 sends the publication request. A person starts it.
