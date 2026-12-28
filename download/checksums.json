@@ -1,8 +1,8 @@
 {
   "ostree": {
-    "url": "https://github.com/ostreedev/ostree/releases/download/v2026.7/libostree-2026.7.tar.xz",
-    "sha256": "43e0295e869927edfd41e7cb9cdf5ca8f8515a6f1460af4b381f1f701168494c",
-    "version": "2026.7"
+    "url": "https://github.com/ostreedev/ostree/releases/download/v2026.8/libostree-2026.8.tar.xz",
+    "sha256": "d21add5ffaabfdbacfe267be3d6dfefb739935f07ae8e105ff0d3c1c32c6efb9",
+    "version": "2026.8"
   },
   "bootc": {
     "url": "https://github.com/bootc-dev/bootc/releases/download/v1.17.7/bootc-1.17.7.tar.zstd",
